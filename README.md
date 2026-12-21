@@ -1,0 +1,92 @@
+# Tank Tracks
+
+![Tank Tracks](images/banner.png)
+
+Real tracked vehicles for SnowRunner. A plugin that gives truck mods working tracks: links that run round the wheels, a drive for each
+side, and turning on the spot.
+
+The plugin does nothing by itself: it needs a vehicle made for it.
+
+![The Tracked Carrier driving over uneven ground](images/driving.gif)
+
+This is a first, experimental version.
+
+## Downloads
+
+On the Releases page:
+
+- **tank_tracks:** the plugin. This is all you need to play with tracked mods.
+- **tank_tracks_modders_kit:** for making tracked vehicles. It has the guide and the Tracked Carrier, a finished vehicle that you can also
+  just drive.
+
+## Requirements
+
+- SnowRunner on PC. Made for the Steam version (1.907887, season 19).
+- [Ultimate ASI Loader](https://github.com/ThirteenAG/Ultimate-ASI-Loader), 64-bit, as `dinput8.dll` in `SnowRunner\Sources\Bin`.
+
+Sideloader isn't needed.
+
+## Install
+
+1. Close the game.
+2. Copy the `scripts` folder from the **tank_tracks** zip into `SnowRunner\Sources\Bin`. You should have
+   `Sources\Bin\scripts\sr_tracks.asi`.
+
+To drive the Tracked Carrier, copy `Mods\tracked_carrier` from the **modders kit** into `Documents\My Games\SnowRunner\Media\Mods` and
+enable it in the game's Mod Manager. It's in the truck store under scouts, for 1000.
+
+To uninstall, sell your tracked vehicles and disable their mods, then delete `sr_tracks.asi`.
+
+## Driving
+
+![The Tracked Carrier turning on the spot](images/turning.gif)
+
+- **Left and right with the throttle:** turns while driving.
+- **Left and right without the throttle:** turns on the spot.
+- **In reverse** it steers like a car. To change that, set `ReverseLikeCar=0` in `sr_tracks.ini`.
+
+## For modders
+
+One `<Tracks>` block in the truck's XML sets it all up. Trucks without the block aren't touched. You make:
+
+- the truck's mesh, with a bone for each road wheel
+- a mesh of up to 16 track links, which the plugin repeats until the track is full
+
+Also supported:
+
+- tracks that follow the suspension, with your choice of slack, grip and turning force
+- steering levers that move, with the driver's hands on them
+- four tracks, and vehicles that bend in the middle to steer
+- track prints on the ground, with a script that makes the textures
+
+`guide.html` in the modders kit explains every step and setting, with a list of common mistakes. The Tracked Carrier is a finished example
+to copy from, with its FBX files and textures.
+
+Your players need the plugin as well as your mod, but not the kit. Please link them here instead of packing the plugin with your mod.
+
+## Known limits
+
+- Co-op, tracked trailers and uploading a tracked mod to mod.io are untested.
+- Without the plugin, a tracked vehicle has no visible tracks and doesn't steer.
+- After a game update the plugin looks for what it needs in the new version, and stays off if it can't find it.
+
+## Problems
+
+Report problems in Issues and attach `Documents\My Games\SnowRunner\sr_tracks.log`.
+
+## Credits
+
+The Tracked Carrier is built from two models shared under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), both changed:
+
+- ["GAZ-47"](https://sketchfab.com/3d-models/gaz-47-23eccd03cb3240589ad2f8bdbaed5266) by Labus: body, wheels and links
+- ["Steyr RSO/01"](https://sketchfab.com/3d-models/steyr-rso01-b31001851855484f9321b1001242bb8a) by Hsu.Pei.Ge: seat, levers and
+  instrument panel
+
+## Terms
+
+The plugin is free to use. Please don't reupload or modify it. The source code is not included.
+
+See also [Gearbox Overhaul](https://github.com/skoinks/gearbox-overhaul) and
+[Overdue Maintenance](https://github.com/skoinks/overdue-maintenance).
+
+Not affiliated with Saber Interactive or Focus Entertainment.
