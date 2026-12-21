@@ -13,7 +13,7 @@ This is a first, experimental version.
 
 ## Downloads
 
-On the Releases page:
+On the [Releases page](https://github.com/skoinks/tank-tracks/releases):
 
 - **tank_tracks:** the plugin. This is all you need to play with tracked mods.
 - **tank_tracks_modders_kit:** for making tracked vehicles. It has the guide and the Tracked Carrier, a finished vehicle that you can also
