@@ -35,6 +35,10 @@ Sideloader isn't needed.
 To drive the Tracked Carrier, copy `Mods\tracked_carrier` from the **modders kit** into `Documents\My Games\SnowRunner\Media\Mods` and
 enable it in the game's Mod Manager. It's in the truck store under scouts, for 1000.
 
+- This isn't the folder your mod.io mods are in (`base\Mods\.modio`). The carrier won't show up there.
+- If there's no `Media` or `Mods` folder, create it.
+- `classes`, `meshes` and `textures` should be directly inside `Media\Mods\tracked_carrier`.
+
 To uninstall, sell your tracked vehicles and disable their mods, then delete `sr_tracks.asi`.
 
 ## Driving
