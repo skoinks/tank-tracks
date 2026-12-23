@@ -9,7 +9,7 @@ The plugin does nothing by itself: it needs a vehicle made for it.
 
 ![The Tracked Carrier driving over uneven ground](images/driving.gif)
 
-This is a first, experimental version.
+This is an early, experimental version.
 
 ## Downloads
 
@@ -39,6 +39,8 @@ enable it in the game's Mod Manager. It's in the truck store under scouts, for 1
 - If there's no `Media` or `Mods` folder, create it.
 - `classes`, `meshes` and `textures` should be directly inside `Media\Mods\tracked_carrier`.
 
+To update, copy the new `scripts` folder over the old one.
+
 To uninstall, sell your tracked vehicles and disable their mods, then delete `sr_tracks.asi`.
 
 ## Driving
@@ -48,6 +50,8 @@ To uninstall, sell your tracked vehicles and disable their mods, then delete `sr
 - **Left and right with the throttle:** turns while driving.
 - **Left and right without the throttle:** turns on the spot.
 - **In reverse** it steers like a car. To change that, set `ReverseLikeCar=0` in `sr_tracks.ini`.
+- **Broken wheels** weaken their track. When more than half of them are broken it comes off, until you repair the wheels. To switch this
+  off, set `Damage=0` in `sr_tracks.ini`.
 
 ## For modders
 
@@ -59,6 +63,7 @@ One `<Tracks>` block in the truck's XML sets it all up. Trucks without the block
 Also supported:
 
 - tracks that follow the suspension, with your choice of slack, grip and turning force
+- several kinds of track for one vehicle, sold in the garage as tires
 - steering levers that move, with the driver's hands on them
 - four tracks, and vehicles that bend in the middle to steer
 - track prints on the ground, with a script that makes the textures
