@@ -7,9 +7,9 @@ side, and turning on the spot.
 
 The plugin does nothing by itself: it needs a vehicle made for it.
 
-![The Tracked Carrier in a river](images/carrier.png)
+![The Tracked Carrier climbing out of a river](images/carrier.gif)
 
-[Watch the video](https://github.com/skoinks/tank-tracks/blob/main/videos/carrier.mp4) (50 seconds, no sound). The gear shifter in it
+[Watch the whole video on mod.io](https://mod.io/g/snowrunner/m/tank-tracks) (50 seconds, no sound). The gear shifter in it
 is [Gearbox Overhaul](https://github.com/skoinks/gearbox-overhaul).
 
 ![The Tracked Carrier driving over uneven ground](images/driving.gif)
