@@ -104,7 +104,7 @@ The Tracked Carrier is built from two models shared under [CC BY 4.0](https://cr
 
 The plugin is free to use. Please don't reupload or modify it. The source code is not included.
 
-See also [Gearbox Overhaul](https://github.com/skoinks/gearbox-overhaul) and
-[Overdue Maintenance](https://github.com/skoinks/overdue-maintenance).
+See also [Gearbox Overhaul](https://github.com/skoinks/gearbox-overhaul),
+[Overdue Maintenance](https://github.com/skoinks/overdue-maintenance) and [Walk Around](https://github.com/skoinks/walk-around).
 
 Not affiliated with Saber Interactive or Focus Entertainment.
