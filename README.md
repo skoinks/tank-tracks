@@ -2,10 +2,11 @@
 
 ![Tank Tracks](images/banner.png)
 
-Real tracked vehicles for SnowRunner. A plugin that gives truck mods working tracks: links that run round the wheels, a drive for each
-side, and turning on the spot.
+**A plugin that makes tracked vehicles possible in SnowRunner. It's not a vehicle pack.** Vehicle mods made for it get working tracks:
+links that run round the wheels, a drive for each side, and turning on the spot.
 
-The plugin does nothing by itself: it needs a vehicle made for it.
+By itself it changes nothing in the game. It doesn't put tracks on the game's own trucks, or on mods that weren't made for it. There's
+one vehicle to try it with, the Tracked Carrier, in the modders kit.
 
 ![The Tracked Carrier climbing out of a river](images/carrier.gif)
 
