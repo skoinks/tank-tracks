@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.1
+
+- For modders: a second kind of track added to the Tracked Carrier no longer asks for a suspension upgrade that doesn't exist. The guide
+  says how to avoid this on your own vehicle.
+- The plugin works the same as 0.2.
+
 ## 0.2
 
 - Fixed the plugin staying off when another mod's loader starts it early. Thanks to Ruby_, who reported this in Gearbox Overhaul and

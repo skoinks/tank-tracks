@@ -49,9 +49,12 @@ To uninstall, sell your tracked vehicles and disable their mods, then delete `sr
 
 - **Left and right with the throttle:** turns while driving.
 - **Left and right without the throttle:** turns on the spot.
-- **In reverse** it steers like a car. To change that, set `ReverseLikeCar=0` in `sr_tracks.ini`.
+- **In reverse** it steers like a car. To change that, set `ReverseLikeCar=0` in the settings.
 - **Broken wheels** weaken their track. When more than half of them are broken it comes off, until you repair the wheels. To switch this
-  off, set `Damage=0` in `sr_tracks.ini`.
+  off, set `Damage=0` in the settings.
+
+The settings are in `Documents\My Games\SnowRunner\sr_tracks.ini`. The plugin makes this file the first time you play. Changes work as soon as
+you save it.
 
 ## For modders
 
