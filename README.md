@@ -27,7 +27,7 @@ On the [Releases page](https://github.com/skoinks/tank-tracks/releases):
 
 ## Requirements
 
-- SnowRunner on PC. Made for the Steam version (1.907887, season 19).
+- SnowRunner on PC. Made for the Steam version (1.907887, season 19). The Epic version is untested.
 - [Ultimate ASI Loader](https://github.com/ThirteenAG/Ultimate-ASI-Loader), 64-bit, as `dinput8.dll` in `SnowRunner\Sources\Bin`.
 
 Sideloader isn't needed.
@@ -38,12 +38,24 @@ Sideloader isn't needed.
 2. Copy the `scripts` folder from the **tank_tracks** zip into `SnowRunner\Sources\Bin`. You should have
    `Sources\Bin\scripts\sr_tracks.asi`.
 
-To drive the Tracked Carrier, copy `Mods\tracked_carrier` from the **modders kit** into `Documents\My Games\SnowRunner\Media\Mods` and
-enable it in the game's Mod Manager. It's in the truck store under scouts, for 1000.
+### The Tracked Carrier
 
-- This isn't the folder your mod.io mods are in (`base\Mods\.modio`). The carrier won't show up there.
-- If there's no `Media` or `Mods` folder, create it.
+It works in the Proving Grounds, not in the campaign. You won't find it by searching the Mod Browser, which only lists mods from mod.io.
+
+1. Copy `Mods\tracked_carrier` from the **modders kit** into `Documents\My Games\SnowRunner\Media\Mods`. If there's no `Media` or `Mods`
+   folder, create it.
+2. In the main menu, open **Mod Browser > More > Select map** and pick the Summer or Winter Proving Grounds.
+3. Once you're on the map, open **Mod manager** in the **Tools** menu (top right) and enable `tracked_carrier`. It's already converted.
+4. Open **Garage** in the Tools menu. The carrier is in the truck store under scouts, for 1000. If it isn't there, press **Reload** in the
+   Tools menu.
+
+If it isn't in the Mod manager:
+
 - `classes`, `meshes` and `textures` should be directly inside `Media\Mods\tracked_carrier`.
+- If Windows keeps your Documents in OneDrive, use that Documents folder.
+- `base\Mods\.modio` is for mod.io mods. The carrier doesn't go there.
+
+### Update or uninstall
 
 To update, copy the new `scripts` folder over the old one.
 
