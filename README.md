@@ -38,6 +38,12 @@ Sideloader isn't needed.
 2. Copy the `scripts` folder from the **tank_tracks** zip into `SnowRunner\Sources\Bin`. You should have
    `Sources\Bin\scripts\sr_tracks.asi`.
 
+On Linux or a Steam Deck, Proton doesn't load `dinput8.dll` by itself. In Steam, set the game's launch options to:
+
+```
+WINEDLLOVERRIDES="dinput8=n,b" %command%
+```
+
 ### The Tracked Carrier
 
 It works in the Proving Grounds, not in the campaign. You won't find it by searching the Mod Browser, which only lists mods from mod.io.
