@@ -124,6 +124,6 @@ The plugin is free to use. Please don't reupload or modify it. The source code i
 
 See also [Gearbox Overhaul](https://github.com/skoinks/gearbox-overhaul),
 [Overdue Maintenance](https://github.com/skoinks/overdue-maintenance), [Walk Around](https://github.com/skoinks/walk-around)
-and [Exterior Gauges](https://github.com/skoinks/exterior-gauges).
+and [Gauges Overhaul](https://github.com/skoinks/exterior-gauges).
 
 Not affiliated with Saber Interactive or Focus Entertainment.
