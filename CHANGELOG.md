@@ -5,6 +5,7 @@
 - Halftracks: vehicles that steer with their front wheels and have tracks behind.
 - A new vehicle to try it with, the M16 Halftrack, without its guns. It comes with the modders kit and in the download on mod.io. The garage
   has four sets for it: combat or mud tires in front, with rubber tracks or steel cleats behind.
+- Fixed: a truck could get the grip of a tracked vehicle that was no longer there.
 - For modders: the guide has a chapter on halftracks, and the M16 is there to copy from.
 
 ## 0.2.1
