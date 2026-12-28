@@ -29,7 +29,7 @@ On the [Releases page](https://github.com/skoinks/tank-tracks/releases):
 
 ## Requirements
 
-- SnowRunner on PC. Made for the Steam version (1.907887, season 19). The Epic version is untested.
+- SnowRunner on PC, Steam or Epic. Made for version 1.907887 (season 19).
 - [Ultimate ASI Loader](https://github.com/ThirteenAG/Ultimate-ASI-Loader), 64-bit, as `dinput8.dll` in `SnowRunner\Sources\Bin`.
 
 Sideloader isn't needed.
