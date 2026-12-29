@@ -136,7 +136,7 @@ under the same licence. It was changed: the guns are left out, and mud tires and
 The plugin is free to use. Please don't reupload or modify it. The source code is not included.
 
 See also [Gearbox Overhaul](https://github.com/skoinks/gearbox-overhaul),
-[Overdue Maintenance](https://github.com/skoinks/overdue-maintenance), [Walk Around](https://github.com/skoinks/walk-around),
+[Overdue Maintenance](https://github.com/skoinks/overdue-maintenance),
 [Gauges Overhaul](https://github.com/skoinks/exterior-gauges),
 [Weather Effects Overhaul](https://github.com/skoinks/weather-effects-overhaul) and
 [Immersive Minimap and GPS](https://github.com/skoinks/immersive-minimap-and-gps).
