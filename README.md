@@ -138,7 +138,9 @@ The plugin is free to use. Please don't reupload or modify it. The source code i
 See also [Gearbox Overhaul](https://github.com/skoinks/gearbox-overhaul),
 [Overdue Maintenance](https://github.com/skoinks/overdue-maintenance),
 [Gauges Overhaul](https://github.com/skoinks/exterior-gauges),
-[Weather Effects Overhaul](https://github.com/skoinks/weather-effects-overhaul) and
-[Immersive Minimap and GPS](https://github.com/skoinks/immersive-minimap-and-gps).
+[Weather and Effects Overhaul](https://github.com/skoinks/weather-effects-overhaul),
+[Immersive Minimap and GPS](https://github.com/skoinks/immersive-minimap-and-gps),
+[Paint Shop Overhaul](https://github.com/skoinks/paint-shop-overhaul) and
+[Seat and Mirror Adjustment](https://github.com/skoinks/seat-and-mirror-adjustment).
 
 Not affiliated with Saber Interactive or Focus Entertainment.
