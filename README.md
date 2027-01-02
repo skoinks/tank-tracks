@@ -2,6 +2,8 @@
 
 ![Tank Tracks](images/banner.png)
 
+**Discord: [Skoinks's Tech Emporium](https://discord.gg/5sax6hjRY)**
+
 **A plugin that makes tracked vehicles possible in SnowRunner. It's not a vehicle pack.** Vehicle mods made for it get working tracks:
 links that run round the wheels, a drive for each side, and turning on the spot.
 
